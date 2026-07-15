@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/cake-business/"
+title = "Cake Business"
+version = "1.0.0"
+id = "artifacts/cake-business"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/cake-business/" ]
+localPort = 18783
+
+[services.development]
+run = "pnpm --filter @workspace/cake-business run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/cake-business", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/cake-business/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "18783"
+BASE_PATH = "/cake-business/"
