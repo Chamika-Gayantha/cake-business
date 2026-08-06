@@ -14,7 +14,7 @@ import chocolateDrip from '@/assets/chocolate-drip.jpg';
 import graduationCake from '@/assets/graduation-cake.jpg';
 
 // ── WhatsApp helper ────────────────────────────────────────────────────────
-const WA_NUMBER = '94784599031';
+const WA_NUMBER = '94717504543';
 const waLink = (msg = 'Hello Sweet Bliss Cakes! I would like to place an order.') =>
   `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`;
 
